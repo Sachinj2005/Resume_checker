@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>ResumeAI — Smart Resume Analyzer</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+      <div class="logo">ResumeAI</div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#analyzer">Analyzer</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+
+      <button class="dark-toggle" onclick="toggleDarkMode()">🌙</button>
+    </nav>
+
+    <!-- HERO -->
+
+    <section id="home" class="hero">
+      <h1>AI Resume Screening Platform</h1>
+
+      <p>
+        Analyze resumes using Machine Learning and Natural Language Processing
+      </p>
+
+      <button onclick="scrollToAnalyzer()">Start AI Analysis</button>
+    </section>
+
+    <!-- FEATURES -->
+
+    <section id="features" class="features">
+      <h2>Platform Features</h2>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>AI Resume Classification</h3>
+          <p>Automatically detect job categories.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Skill Detection</h3>
+          <p>Identify technical skills instantly.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>ATS Resume Score</h3>
+          <p>Evaluate resume strength.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Career Recommendations</h3>
+          <p>Suggest best career paths.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANALYZER -->
+
+    <section id="analyzer" class="analyzer">
+      <h2>AI Resume Analyzer</h2>
+
+      <textarea
+        id="resumeText"
+        placeholder="Paste your resume here..."
+      ></textarea>
+
+      <h3>Job Description (Optional)</h3>
+
+      <textarea
+        id="jobDescription"
+        placeholder="Paste job description for ATS matching..."
+      ></textarea>
+
+      <div class="drop-zone">
+        <input type="file" id="fileUpload" />
+      </div>
+
+      <div class="button-row">
+        <button onclick="analyzeResume()">Analyze Resume</button>
+
+        <button onclick="resetAnalyzer()">Reset</button>
+      </div>
+
+      <div id="loading" style="display: none">🤖 AI analyzing resume...</div>
+
+      <div id="resultSection"></div>
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about" class="about">
+      <h2>About ResumeAI</h2>
+
+      <p>
+        ResumeAI is an AI powered resume screening platform that helps analyze
+        resumes using Machine Learning and Natural Language Processing.
+      </p>
+    </section>
+
+    <footer>
+      <p>© 2026 ResumeAI — AI Hiring Assistant</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
